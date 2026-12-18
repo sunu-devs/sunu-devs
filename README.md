@@ -1,8 +1,8 @@
-<div align="center">
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e293b&height=130&text=SUNU&fontSize=50&fontColor=f8fafc&fontAlignY=42&desc=Backend%20Developer%20%E2%80%A2%20Learning%20DevOps&descSize=16&descAlignY=72" width="100%" />
 
-개발한 서비스를 직접 배포하고 운영하는 DevOps를 공부중.
+개발한 서비스를 직접 배포하고 운영하는 DevOps
 
 </div>
 
@@ -72,5 +72,4 @@
 
 <br/>
 
-<div align="center">
 </div>****
